@@ -23,7 +23,7 @@ import 'dart:math' show sqrt;
 
 import 'package:flutter/material.dart';
 import 'package:iwayplus_scanner/iwayplus_scanner.dart';
-
+import 'dashboard/dashboard_screen.dart';
 const _apiKey = String.fromEnvironment('IWAYPLUS_API_KEY');
 const _venue = String.fromEnvironment('IWAYPLUS_VENUE');
 const _mapUrl = String.fromEnvironment(
@@ -59,7 +59,7 @@ class ScannerExampleApp extends StatelessWidget {
         brightness: Brightness.dark,
       ),
     ),
-    home: const _Home(),
+    home: const DashboardScreen(),
   );
 }
 
